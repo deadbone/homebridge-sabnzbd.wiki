@@ -26,7 +26,8 @@ npm_config_cache=/private/tmp/homebridge-sabnzbd-npm-cache npm pack --dry-run
 2. Update `CHANGELOG.md`.
 3. Run lint, build, tests and package dry-run.
 4. Commit and push.
-5. Create a GitHub Release before publishing to npm.
+5. Push the matching Git tag. The workflow publishes beta tags to npm `beta` and stable tags to `latest`.
+6. Verify the npm channel before creating the GitHub release.
 
 ## Francais
 
@@ -56,6 +57,7 @@ npm_config_cache=/private/tmp/homebridge-sabnzbd-npm-cache npm pack --dry-run
 2. Mettre à jour `CHANGELOG.md`.
 3. Lancer lint, build, tests et package dry-run.
 4. Commit et push.
-5. Créer une GitHub Release avant toute publication npm.
+5. Pousser le tag Git correspondant. Le workflow publie les bêtas sur le canal npm `beta` et les versions stables sur `latest`.
+6. Vérifier le canal npm avant de créer la version sur GitHub.
 
 Les tests simulent l'API SABnzbd et ne nécessitent pas d'instance réelle.

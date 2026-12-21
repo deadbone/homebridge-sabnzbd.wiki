@@ -21,6 +21,8 @@ After npm publication:
 npm install -g homebridge-sabnzbd
 ```
 
+To try the beta once published, run `npm install -g homebridge-sabnzbd@beta`.
+
 ## Local Development
 
 ```sh
@@ -53,6 +55,8 @@ Une fois le paquet publié sur npm :
 ```sh
 npm install -g homebridge-sabnzbd
 ```
+
+Pour essayer la bêta une fois publiée, utilisez `npm install -g homebridge-sabnzbd@beta`.
 
 ## Développement Local
 
